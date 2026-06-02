@@ -4,36 +4,37 @@ ini_set('display_startup_errors', 1);
 error_reporting(E_ALL);
 session_start();
 
-use App\Inc\Auth;
-use App\Inc\ErrorHandler;
+use App\Shared\Infrastructure\Auth;
+use App\Shared\Infrastructure\ErrorHandler;
+use App\Shared\Infrastructure\Database;
 
 define('BASE_PATH', dirname(__DIR__)); //project directory name(path)(until MVC)
 
 // load application classes before using ErrorHandler
 require_once BASE_PATH . '/vendor/autoload.php';
-require_once BASE_PATH . '/App/Inc/Database.php';
-require_once BASE_PATH . '/App/Inc/CustomPath.php';
+require_once BASE_PATH . '/App/Shared/Infrastructure/Database.php';
+require_once BASE_PATH . '/App/Shared/Infrastructure/CustomPath.php';
 
 // ensure logs directory exists and register global error handler
 ErrorHandler::register();
 
-use App\Controller\ApiCatalogController;
-use App\Controller\ApiDetailsController;
-use App\Controller\ApiUserController;
-use App\Controller\CatalogController;
-use App\Controller\DetailsController;
-use App\Controller\SuggestController;
-use App\Repository\UserRepository;
-use App\Service\UserService;
-use App\Controller\UserController;
+use App\Catalog\Presentation\Controller\ApiCatalogController;
+use App\Catalog\Presentation\Controller\ApiDetailsController;
+use App\User\Presentation\Controller\ApiUserController;
+use App\Catalog\Presentation\Controller\CatalogController;
+use App\Catalog\Presentation\Controller\DetailsController;
+use App\Suggestion\Presentation\Controller\SuggestController;
+use App\User\Infrastructure\Persistence\UserRepository;
+use App\User\Application\UseCase\UserService;
+use App\User\Presentation\Controller\UserController;
 
-use App\Repository\CatalogRepository;
-use App\Repository\FormatRepository;
+use App\Catalog\Infrastructure\Persistence\CatalogRepository;
+use App\Format\Infrastructure\Persistence\FormatRepository;
 
-use App\Service\CatalogService;
-use App\Service\FormatService;
-use App\Service\MailerService;
-use App\Validation\Validator;
+use App\Catalog\Application\UseCase\CatalogService;
+use App\Format\Application\UseCase\FormatService;
+use App\Shared\Infrastructure\MailerService;
+use App\Shared\Application\Validator\Validator;
 
 //loading environment variables for .env
 use Dotenv\Dotenv;
@@ -70,53 +71,38 @@ $userService = new UserService($userRepo, $validator);
 $userController = new UserController($userService);
 $apiUserController = new ApiUserController($userService);
 
-/*ROUTING */
-//if url has page use it
-//otherwise use home
-$page = $_GET['page'] ?? 'home';
+/* ROUTING */
 
+// Default route
+$page = $_GET['page'] ?? 'login';
+
+/*
+|--------------------------------------------------------------------------
+| Protected Pages
+|--------------------------------------------------------------------------
+*/
 $protectedPages = [
-    'home',
     'catalog',
     'details',
-    'suggest'
+    'suggest',
+    'logout'
 ];
 
-if (in_array($page, $protectedPages)) {
+if (in_array($page, $protectedPages, true)) {
     Auth::requireLogin();
 }
-//manual resourcebundle_get_error_code
-//decide which controller/method should run
 
+/*
+|--------------------------------------------------------------------------
+| Route Dispatching
+|--------------------------------------------------------------------------
+*/
 switch ($page) {
 
-    case 'details':
-        $detailsController->show();
-        break;
+    /* ==========================
+       WEB ROUTES
+    ========================== */
 
-    case 'suggest':
-        $controller = new SuggestController($formatService, $mailerService);
-        $controller->index();
-        break;
-
-    case 'catalog':
-        $catalogController->index();
-        break;
-
-    /* 
-    Api for catalog, details
-    */
-    case 'api-catalog':
-        $apiCatalogController->index();
-        break;
-
-    case 'api-details':
-        $apiDetailsController->show();
-        break;
-
-    /* 
-    login and register route
-    */
     case 'login':
         $userController->showLogin();
         break;
@@ -137,7 +123,30 @@ switch ($page) {
         $userController->logout();
         break;
 
-    //API Auth Routes
+    case 'catalog':
+        $catalogController->index();
+        break;
+
+    case 'details':
+        $detailsController->show();
+        break;
+
+    case 'suggest':
+        $suggestController->index();
+        break;
+
+    /* ==========================
+       API ROUTES
+    ========================== */
+
+    case 'api-catalog':
+        $apiCatalogController->index();
+        break;
+
+    case 'api-details':
+        $apiDetailsController->show();
+        break;
+
     case 'api-login':
         $apiUserController->login();
         break;
@@ -150,10 +159,18 @@ switch ($page) {
         $apiUserController->logout();
         break;
 
-    // default:
-    //     $userController->showLogin();
-    //     break;
+    /* ==========================
+       404
+    ========================== */
 
     default:
-        throw new \App\Inc\HttpException(404, 'Not found.');
+        http_response_code(404);
+
+        echo "
+        <h1>404 Page Not Found</h1>
+        <p>The requested page could not be served.</p>
+        <p><a href='?page=login'>Go to Login</a></p>
+        ";
+
+        exit;
 }

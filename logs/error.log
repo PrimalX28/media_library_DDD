@@ -72,3 +72,122 @@ Stack: #0 C:\xampp\htdocs\MediaLibrary-MVC-\App\Validation\Validator.php(94): Ap
 #5 C:\xampp\htdocs\MediaLibrary-MVC-\App\Controller\UserController.php(59): App\Controller\BaseController->handle(Object(Closure))
 #6 C:\xampp\htdocs\MediaLibrary-MVC-\Public\index.php(133): App\Controller\UserController->register()
 #7 {main}
+[2026-06-01 06:51:13] Uncaught exception: Not found. in C:\xampp\htdocs\PHP_OOP_DDD_MVC_SOLID\Public\index.php:158
+Stack: #0 {main}
+[2026-06-01 06:51:18] Uncaught exception: Not found. in C:\xampp\htdocs\PHP_OOP_DDD_MVC_SOLID\Public\index.php:158
+Stack: #0 {main}
+[2026-06-01 06:51:32] Uncaught exception: Not found. in C:\xampp\htdocs\PHP_OOP_DDD_MVC_SOLID\Public\index.php:158
+Stack: #0 {main}
+[2026-06-01 06:51:32] Uncaught exception: Not found. in C:\xampp\htdocs\PHP_OOP_DDD_MVC_SOLID\Public\index.php:158
+Stack: #0 {main}
+[2026-06-01 06:52:07] Uncaught exception: Not found. in C:\xampp\htdocs\PHP_OOP_DDD_MVC_SOLID\Public\index.php:158
+Stack: #0 {main}
+[2026-06-01 06:53:34] Uncaught exception: Not found. in C:\xampp\htdocs\PHP_OOP_DDD_MVC_SOLID\Public\index.php:158
+Stack: #0 {main}
+[2026-06-01 06:54:07] Uncaught exception: Not found. in C:\xampp\htdocs\PHP_OOP_DDD_MVC_SOLID\Public\index.php:158
+Stack: #0 {main}
+[2026-06-01 06:54:08] Uncaught exception: Not found. in C:\xampp\htdocs\PHP_OOP_DDD_MVC_SOLID\Public\index.php:158
+Stack: #0 {main}
+[2026-06-01 06:54:08] Uncaught exception: Not found. in C:\xampp\htdocs\PHP_OOP_DDD_MVC_SOLID\Public\index.php:158
+Stack: #0 {main}
+[2026-06-01 06:54:08] Uncaught exception: Not found. in C:\xampp\htdocs\PHP_OOP_DDD_MVC_SOLID\Public\index.php:158
+Stack: #0 {main}
+[2026-06-01 06:54:08] Uncaught exception: Not found. in C:\xampp\htdocs\PHP_OOP_DDD_MVC_SOLID\Public\index.php:158
+Stack: #0 {main}
+[2026-06-01 06:54:08] Uncaught exception: Not found. in C:\xampp\htdocs\PHP_OOP_DDD_MVC_SOLID\Public\index.php:158
+Stack: #0 {main}
+[2026-06-01 06:54:08] Uncaught exception: Not found. in C:\xampp\htdocs\PHP_OOP_DDD_MVC_SOLID\Public\index.php:158
+Stack: #0 {main}
+[2026-06-01 06:54:09] Uncaught exception: Not found. in C:\xampp\htdocs\PHP_OOP_DDD_MVC_SOLID\Public\index.php:158
+Stack: #0 {main}
+[2026-06-01 06:54:38] Uncaught exception: Not found. in C:\xampp\htdocs\PHP_OOP_DDD_MVC_SOLID\Public\index.php:158
+Stack: #0 {main}
+[2026-06-01 06:56:02] Uncaught exception: Not found. in C:\xampp\htdocs\PHP_OOP_DDD_MVC_SOLID\Public\index.php:158
+Stack: #0 {main}
+[2026-06-01 06:56:02] Uncaught exception: Not found. in C:\xampp\htdocs\PHP_OOP_DDD_MVC_SOLID\Public\index.php:158
+Stack: #0 {main}
+[2026-06-01 06:56:03] Uncaught exception: Not found. in C:\xampp\htdocs\PHP_OOP_DDD_MVC_SOLID\Public\index.php:158
+Stack: #0 {main}
+[2026-06-01 06:56:03] Uncaught exception: Not found. in C:\xampp\htdocs\PHP_OOP_DDD_MVC_SOLID\Public\index.php:158
+Stack: #0 {main}
+[2026-06-01 06:56:03] Uncaught exception: Not found. in C:\xampp\htdocs\PHP_OOP_DDD_MVC_SOLID\Public\index.php:158
+Stack: #0 {main}
+[2026-06-01 06:56:03] Uncaught exception: Not found. in C:\xampp\htdocs\PHP_OOP_DDD_MVC_SOLID\Public\index.php:158
+Stack: #0 {main}
+[2026-06-01 06:56:03] Uncaught exception: Not found. in C:\xampp\htdocs\PHP_OOP_DDD_MVC_SOLID\Public\index.php:158
+Stack: #0 {main}
+[2026-06-01 06:56:10] Uncaught exception: Not found. in C:\xampp\htdocs\PHP_OOP_DDD_MVC_SOLID\Public\index.php:158
+Stack: #0 {main}
+[2026-06-01 06:57:06] Uncaught exception: Not found. in C:\xampp\htdocs\PHP_OOP_DDD_MVC_SOLID\Public\index.php:158
+Stack: #0 {main}
+[2026-06-01 06:57:07] Uncaught exception: Not found. in C:\xampp\htdocs\PHP_OOP_DDD_MVC_SOLID\Public\index.php:158
+Stack: #0 {main}
+[2026-06-01 06:57:07] Uncaught exception: Not found. in C:\xampp\htdocs\PHP_OOP_DDD_MVC_SOLID\Public\index.php:158
+Stack: #0 {main}
+[2026-06-01 06:57:07] Uncaught exception: Not found. in C:\xampp\htdocs\PHP_OOP_DDD_MVC_SOLID\Public\index.php:158
+Stack: #0 {main}
+[2026-06-01 06:57:08] Uncaught exception: Not found. in C:\xampp\htdocs\PHP_OOP_DDD_MVC_SOLID\Public\index.php:158
+Stack: #0 {main}
+[2026-06-01 06:57:08] Uncaught exception: Not found. in C:\xampp\htdocs\PHP_OOP_DDD_MVC_SOLID\Public\index.php:158
+Stack: #0 {main}
+[2026-06-01 06:57:08] Uncaught exception: Not found. in C:\xampp\htdocs\PHP_OOP_DDD_MVC_SOLID\Public\index.php:158
+Stack: #0 {main}
+[2026-06-01 06:57:48] Uncaught exception: Not found. in C:\xampp\htdocs\PHP_OOP_DDD_MVC_SOLID\Public\index.php:158
+Stack: #0 {main}
+[2026-06-01 10:29:17] Uncaught exception: Interface "App\Contract\UserRepositoryInterface" not found in C:\xampp\htdocs\PHP_OOP_DDD_MVC_SOLID\App\Repository\UserRepository.php:7
+Stack: #0 C:\xampp\htdocs\PHP_OOP_DDD_MVC_SOLID\vendor\composer\ClassLoader.php(576): include()
+#1 C:\xampp\htdocs\PHP_OOP_DDD_MVC_SOLID\vendor\composer\ClassLoader.php(427): Composer\Autoload\{closure}('C:\\xampp\\htdocs...')
+#2 C:\xampp\htdocs\PHP_OOP_DDD_MVC_SOLID\Public\index.php(66): Composer\Autoload\ClassLoader->loadClass('App\\Repository\\...')
+#3 {main}
+[2026-06-01 11:56:04] Uncaught exception: Undefined variable $relativeClass in C:\xampp\htdocs\PHP_OOP_DDD_MVC_SOLID\App\Shared\Infrastructure\CustomPath.php:9
+Stack: #0 C:\xampp\htdocs\PHP_OOP_DDD_MVC_SOLID\App\Shared\Infrastructure\CustomPath.php(9): App\Shared\Infrastructure\ErrorHandler::handleError(2, 'Undefined varia...', 'C:\\xampp\\htdocs...', 9)
+#1 C:\xampp\htdocs\PHP_OOP_DDD_MVC_SOLID\Public\index.php(46): {closure}('Database')
+#2 {main}
+[2026-06-01 11:59:16] Uncaught exception: Class "Database" not found in C:\xampp\htdocs\PHP_OOP_DDD_MVC_SOLID\Public\index.php:46
+Stack: #0 {main}
+[2026-06-01 11:59:17] Uncaught exception: Class "Database" not found in C:\xampp\htdocs\PHP_OOP_DDD_MVC_SOLID\Public\index.php:46
+Stack: #0 {main}
+[2026-06-01 12:02:54] Uncaught exception: Class "App\Repository\CatalogRepository" not found in C:\xampp\htdocs\PHP_OOP_DDD_MVC_SOLID\Public\index.php:50
+Stack: #0 {main}
+[2026-06-01 12:05:21] Uncaught exception: Class "App\Catalog\Infrastructure\Persistence\BaseRepository" not found in C:\xampp\htdocs\PHP_OOP_DDD_MVC_SOLID\App\Catalog\Infrastructure\Persistence\CatalogRepository.php:8
+Stack: #0 C:\xampp\htdocs\PHP_OOP_DDD_MVC_SOLID\vendor\composer\ClassLoader.php(576): include()
+#1 C:\xampp\htdocs\PHP_OOP_DDD_MVC_SOLID\vendor\composer\ClassLoader.php(427): Composer\Autoload\{closure}('C:\\xampp\\htdocs...')
+#2 C:\xampp\htdocs\PHP_OOP_DDD_MVC_SOLID\Public\index.php(50): Composer\Autoload\ClassLoader->loadClass('App\\Catalog\\Inf...')
+#3 {main}
+[2026-06-01 12:08:29] Uncaught exception: Interface "App\Catalog\Domain\Repository\BaseRepositoryInterface" not found in C:\xampp\htdocs\PHP_OOP_DDD_MVC_SOLID\App\Catalog\Domain\Repository\CatalogRepositoryInterface.php:5
+Stack: #0 C:\xampp\htdocs\PHP_OOP_DDD_MVC_SOLID\vendor\composer\ClassLoader.php(576): include()
+#1 C:\xampp\htdocs\PHP_OOP_DDD_MVC_SOLID\vendor\composer\ClassLoader.php(427): Composer\Autoload\{closure}('C:\\xampp\\htdocs...')
+#2 C:\xampp\htdocs\PHP_OOP_DDD_MVC_SOLID\App\Catalog\Infrastructure\Persistence\CatalogRepository.php(10): Composer\Autoload\ClassLoader->loadClass('App\\Catalog\\Dom...')
+#3 C:\xampp\htdocs\PHP_OOP_DDD_MVC_SOLID\vendor\composer\ClassLoader.php(576): include('C:\\xampp\\htdocs...')
+#4 C:\xampp\htdocs\PHP_OOP_DDD_MVC_SOLID\vendor\composer\ClassLoader.php(427): Composer\Autoload\{closure}('C:\\xampp\\htdocs...')
+#5 C:\xampp\htdocs\PHP_OOP_DDD_MVC_SOLID\Public\index.php(50): Composer\Autoload\ClassLoader->loadClass('App\\Catalog\\Inf...')
+#6 {main}
+[2026-06-01 12:08:31] Uncaught exception: Interface "App\Catalog\Domain\Repository\BaseRepositoryInterface" not found in C:\xampp\htdocs\PHP_OOP_DDD_MVC_SOLID\App\Catalog\Domain\Repository\CatalogRepositoryInterface.php:5
+Stack: #0 C:\xampp\htdocs\PHP_OOP_DDD_MVC_SOLID\vendor\composer\ClassLoader.php(576): include()
+#1 C:\xampp\htdocs\PHP_OOP_DDD_MVC_SOLID\vendor\composer\ClassLoader.php(427): Composer\Autoload\{closure}('C:\\xampp\\htdocs...')
+#2 C:\xampp\htdocs\PHP_OOP_DDD_MVC_SOLID\App\Catalog\Infrastructure\Persistence\CatalogRepository.php(10): Composer\Autoload\ClassLoader->loadClass('App\\Catalog\\Dom...')
+#3 C:\xampp\htdocs\PHP_OOP_DDD_MVC_SOLID\vendor\composer\ClassLoader.php(576): include('C:\\xampp\\htdocs...')
+#4 C:\xampp\htdocs\PHP_OOP_DDD_MVC_SOLID\vendor\composer\ClassLoader.php(427): Composer\Autoload\{closure}('C:\\xampp\\htdocs...')
+#5 C:\xampp\htdocs\PHP_OOP_DDD_MVC_SOLID\Public\index.php(50): Composer\Autoload\ClassLoader->loadClass('App\\Catalog\\Inf...')
+#6 {main}
+[2026-06-01 12:11:23] Uncaught exception: Class "App\Service\CatalogService" not found in C:\xampp\htdocs\PHP_OOP_DDD_MVC_SOLID\Public\index.php:54
+Stack: #0 {main}
+[2026-06-01 12:14:41] Uncaught exception: Class "App\Catalog\Presentation\Controller\BaseController" not found in C:\xampp\htdocs\PHP_OOP_DDD_MVC_SOLID\App\Catalog\Presentation\Controller\CatalogController.php:11
+Stack: #0 C:\xampp\htdocs\PHP_OOP_DDD_MVC_SOLID\vendor\composer\ClassLoader.php(576): include()
+#1 C:\xampp\htdocs\PHP_OOP_DDD_MVC_SOLID\vendor\composer\ClassLoader.php(427): Composer\Autoload\{closure}('C:\\xampp\\htdocs...')
+#2 C:\xampp\htdocs\PHP_OOP_DDD_MVC_SOLID\Public\index.php(58): Composer\Autoload\ClassLoader->loadClass('App\\Catalog\\Pre...')
+#3 {main}
+[2026-06-01 12:18:41] Uncaught exception: Class "App\Validation\Validator" not found in C:\xampp\htdocs\PHP_OOP_DDD_MVC_SOLID\Public\index.php:69
+Stack: #0 {main}
+[2026-06-01 12:21:26] Uncaught exception: Class "App\Catalog\Domain\CatalogFilter" not found in C:\xampp\htdocs\PHP_OOP_DDD_MVC_SOLID\App\Catalog\Application\UseCase\CatalogService.php:40
+Stack: #0 C:\xampp\htdocs\PHP_OOP_DDD_MVC_SOLID\App\Catalog\Presentation\Controller\CatalogController.php(39): App\Catalog\Application\UseCase\CatalogService->getCatalogPage(Array)
+#1 C:\xampp\htdocs\PHP_OOP_DDD_MVC_SOLID\App\Shared\Presentation\BaseController.php(35): App\Catalog\Presentation\Controller\CatalogController->App\Catalog\Presentation\Controller\{closure}()
+#2 C:\xampp\htdocs\PHP_OOP_DDD_MVC_SOLID\App\Catalog\Presentation\Controller\CatalogController.php(38): App\Shared\Presentation\BaseController->handle(Object(Closure))
+#3 C:\xampp\htdocs\PHP_OOP_DDD_MVC_SOLID\Public\index.php(127): App\Catalog\Presentation\Controller\CatalogController->index()
+#4 {main}
+[2026-06-01 12:24:46] Uncaught exception: Class "App\User\Domain\User" not found in C:\xampp\htdocs\PHP_OOP_DDD_MVC_SOLID\App\User\Application\UseCase\UserService.php:56
+Stack: #0 C:\xampp\htdocs\PHP_OOP_DDD_MVC_SOLID\App\User\Presentation\Controller\UserController.php(39): App\User\Application\UseCase\UserService->login(Object(App\User\Application\DTO\UserDTO))
+#1 C:\xampp\htdocs\PHP_OOP_DDD_MVC_SOLID\App\Shared\Presentation\BaseController.php(35): App\User\Presentation\Controller\UserController->App\User\Presentation\Controller\{closure}()
+#2 C:\xampp\htdocs\PHP_OOP_DDD_MVC_SOLID\App\User\Presentation\Controller\UserController.php(38): App\Shared\Presentation\BaseController->handle(Object(Closure))
+#3 C:\xampp\htdocs\PHP_OOP_DDD_MVC_SOLID\Public\index.php(115): App\User\Presentation\Controller\UserController->login()
+#4 {main}
